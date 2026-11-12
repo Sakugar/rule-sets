@@ -3,7 +3,7 @@
 # .yaml file
 
 #HoYoverse 核心服务
-  - DOMAIN-SUFFIX,hoyoverse.com
+DOMAIN-SUFFIX,hoyoverse.com
 DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,hoyo.link
 原神
