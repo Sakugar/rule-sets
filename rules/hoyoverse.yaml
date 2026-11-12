@@ -1,5 +1,6 @@
-# Clash DIRECT Remote Rules
-# HOYOVERSE Games
+# Remote Proxy Rule set - HoYoverse
+# Last Update: 2026/11/12
+# .yaml file
 
 payload:
   # HoYoverse 核心服务
