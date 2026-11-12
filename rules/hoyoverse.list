@@ -6,13 +6,13 @@
 DOMAIN-SUFFIX,hoyoverse.com
 DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,hoyo.link
-原神
+#原神
 DOMAIN-SUFFIX,genshinimpact.com
 DOMAIN-SUFFIX,yuanshen.com
 # 崩坏：星穹铁道
 DOMAIN-SUFFIX,honkaistarrail.com
 DOMAIN-SUFFIX,starrails.com
-绝区零
+#区零
 DOMAIN-SUFFIX,zenlesszonezero.com
 DOMAIN-SUFFIX,juequling.com
 # 崩坏3
