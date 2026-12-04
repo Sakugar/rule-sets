@@ -1,24 +1,24 @@
 # Remote Proxy Rule set - Steam Download
 # Last Update: 2026/11/27
 # .yaml file
-
+payload:
 # Steam Downloads
-- DOMAIN-SUFFIX,steamserver.net,DIRECT
-- DOMAIN-SUFFIX,steamcontent.com,DIRECT
-- DOMAIN-SUFFIX,steamcontent.tnkjmec.com,DIRECT
-- DOMAIN-SUFFIX,content.steamchina.com,DIRECT
-- DOMAIN,st.dl.eccdnx.com,DIRECT
-- DOMAIN,st.dl.bscstorage.net,DIRECT
-- DOMAIN,st.dl.pinyuncloud.com,DIRECT
-- DOMAIN,xz.pphimalayanrt.com,DIRECT
-- DOMAIN,dl.steam.clngaa.com,DIRECT
-- DOMAIN,dl.steam.ksyna.com,DIRECT
-- DOMAIN,steampipe.akamaized.net,DIRECT
-- DOMAIN,steampipe-kr.akamaized.net,DIRECT
-- DOMAIN,steampipe-partner.akamaized.net,DIRECT
-- DOMAIN,steam.eca.qtlglb.com,DIRECT
-- DOMAIN,steam.naeu.qtlglb.com,DIRECT
-- DOMAIN,steam.ru.qtlglb.com,DIRECT
-- DOMAIN,steam.apac.qtlglb.com,DIRECT
-- DOMAIN,edge.steam-dns.top.comcast.net,DIRECT
-- DOMAIN,cdn.mileweb.cs.steampowered.com.8686c.com,DIRECT
+  - DOMAIN-SUFFIX,steamserver.net,DIRECT
+  - DOMAIN-SUFFIX,steamcontent.com,DIRECT
+  - DOMAIN-SUFFIX,steamcontent.tnkjmec.com,DIRECT
+  - DOMAIN-SUFFIX,content.steamchina.com,DIRECT
+  - DOMAIN,st.dl.eccdnx.com,DIRECT
+  - DOMAIN,st.dl.bscstorage.net,DIRECT
+  - DOMAIN,st.dl.pinyuncloud.com,DIRECT
+  - DOMAIN,xz.pphimalayanrt.com,DIRECT
+  - DOMAIN,dl.steam.clngaa.com,DIRECT
+  - DOMAIN,dl.steam.ksyna.com,DIRECT
+  - DOMAIN,steampipe.akamaized.net,DIRECT
+  - DOMAIN,steampipe-kr.akamaized.net,DIRECT
+  - DOMAIN,steampipe-partner.akamaized.net,DIRECT
+  - DOMAIN,steam.eca.qtlglb.com,DIRECT
+  - DOMAIN,steam.naeu.qtlglb.com,DIRECT
+  - DOMAIN,steam.ru.qtlglb.com,DIRECT
+  - DOMAIN,steam.apac.qtlglb.com,DIRECT
+  - DOMAIN,edge.steam-dns.top.comcast.net,DIRECT
+  - DOMAIN,cdn.mileweb.cs.steampowered.com.8686c.com,DIRECT
